@@ -9,7 +9,7 @@
 [![Studio Engines](https://img.shields.io/badge/Studio_Engines-12%2B_In--Browser_Rooms-10B981?style=for-the-badge)](#complete-feature-matrix--12-studio-engines-built-solo)
 [![Solo Commits](https://img.shields.io/badge/Solo_Commits-1%2C880%2B-D8A458?style=for-the-badge)](./MILESTONES.md)
 
-*Built completely solo by [**Mohammad Navidi**](https://github.com/NavidixStudio) — Founder, Art & Film Director & Full-Stack AI Systems Architect.*
+*Built completely solo by [**Mohammad Navidi**](https://github.com/NavidixStudio) — Founder, AI Art & Film Director & Full-Stack AI Systems Architect.*
 
 </div>
 
@@ -126,7 +126,7 @@ We document one high-craft studio capability or creative engineering system at a
 
 ## Collaborations & Contact
 
-Open to **Art & Film Direction (4K commercials, brand films, documentaries)**, **custom AI production pipelines for agencies & brands**, **AI-native product architecture**, and **global creative-tech partnerships**:
+Open to **AI Art & Film Direction (4K commercials, brand films, documentaries)**, **custom AI production pipelines for agencies & brands**, **AI-native product architecture**, and **global creative-tech partnerships**:
 
 - **Live Platform:** [navidixstudio.com](https://navidixstudio.com) · **Studio:** [navidixstudio.com/studio.html](https://navidixstudio.com/studio.html) · **About:** [navidixstudio.com/about.html](https://navidixstudio.com/about.html)
 - **Email:** [mohammadnavidi1380@gmail.com](mailto:mohammadnavidi1380@gmail.com) · **Direct Telegram:** [@NavidixStudio](https://t.me/NavidixStudio)
