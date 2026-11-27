@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "name": "Navidix Studio",
+  "slug": "navidix-studio",
+  "short_description": "Create 4K images, cinematic AI videos, voiceovers, music & documents across 470+ models.",
+  "long_description": "Navidix Studio connects your AI assistant to 470+ frontier multimodal models through one secure OAuth 2.1 MCP server. Generate and edit 4K studio photography (FLUX 3, GPT Image 2.6, Nano Banana 2.1), produce cinematic videos with synchronized native audio (Seedance 2.5/2.0, Google Veo 3.1, Gemini Omni 1.2), synthesize natural voiceovers and original music tracks (ElevenLabs v4, Google Lyria 3, Gemini 3.8 TTS), and export publication-ready DOCX/PDF documents directly into your studio projects.",
+  "website_url": "https://navidixstudio.com/en/",
+  "privacy_policy_url": "https://navidixstudio.com/en/privacy.html",
+  "terms_of_service_url": "https://navidixstudio.com/en/terms.html",
+  "support_url": "https://navidixstudio.com/en/contact.html",
+  "support_email": "support@navidixstudio.com",
+  "icon_url": "https://navidixstudio.com/navidix-mark.png",
+  "categories": ["Creative & Design", "Video & Audio", "Productivity", "Developer Tools"],
+  "mcp": {
+    "transport": "streamable-http",
+    "endpoint": "https://api.navidixstudio.com/v1/mcp",
+    "protocol_versions": ["2025-11-25", "2025-06-18", "2025-03-26"],
+    "auth": {
+      "type": "oauth2.1",
+      "pkce": "S256",
+      "dynamic_client_registration": "https://api.navidixstudio.com/v1/oauth/register",
+      "authorization_url": "https://api.navidixstudio.com/v1/oauth/authorize",
+      "token_url": "https://api.navidixstudio.com/v1/oauth/token",
+      "revocation_url": "https://api.navidixstudio.com/v1/oauth/revoke",
+      "scopes": ["mcp:tools", "image", "video", "audio", "chat", "code", "connectors"]
+    }
+  }
+}
