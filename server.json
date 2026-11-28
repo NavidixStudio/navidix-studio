@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.NavidixStudio/navidix-studio",
+  "name": "com.navidixstudio/navidix-studio",
   "title": "Navidix Studio — AI Image, Video, Audio & Coding MCP",
   "description": "470+ AI models via OAuth 2.1 MCP: 4K images, cinematic videos, voiceovers, music & DOCX/PDF.",
   "websiteUrl": "https://navidixstudio.com/en/",
